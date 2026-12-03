@@ -101,7 +101,7 @@ document.querySelectorAll('.faq-item').forEach(item => {
 
 /* WHATSAPP ADMISSION FORM */
 
-const WHATSAPP_NUMBER = '923359195417';
+const WHATSAPP_NUMBER = '60143900851';
 const leadForm = document.getElementById('leadForm');
 
 if (leadForm) {
