@@ -1,16 +1,48 @@
-
 <!doctype html>
 <html lang="en">
 <head>
- <link rel="icon" type="image/png" href="favicon.png">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Al Noor Quran Academy offers online Quran classes with Tajweed, Hifz and Islamic education for kids and adults worldwide.">
+  <meta name="description" content="Learn about Al Noor Quran Academy, our mission, teaching approach and online Quran tutors.">
   <meta name="theme-color" content="#064b38">
   <title>About Us | Al Noor Quran Academy</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="about-effects.css">
+  <style>
+    /* About page styling: uses the same green-and-gold visual language as contact.html. */
+    .about-intro { padding: 76px 0; }
+    .about-intro .split { align-items:center; gap:42px; }
+    .about-copy h2 { color:var(--green-deep); margin:0 0 16px; font-size:clamp(27px,3vw,38px); line-height:1.2; }
+    .about-copy p { line-height:1.85; }
+    .about-kicker { display:inline-block; color:#a47b2d; font-weight:700; letter-spacing:2px; text-transform:uppercase; font-size:12px; margin-bottom:12px; }
+    .about-photo { position:relative; overflow:hidden; border-radius:18px; min-height:360px; box-shadow:0 18px 45px rgba(0,0,0,.12); }
+    .about-photo img { display:block; width:100%; height:100%; min-height:360px; object-fit:cover; }
+    .about-photo::after { content:""; position:absolute; inset:35% 0 0; background:linear-gradient(transparent,rgba(4,37,27,.82)); pointer-events:none; }
+    .about-photo-caption { position:absolute; z-index:1; left:26px; right:26px; bottom:24px; color:#fff; }
+    .about-photo-caption h3 { margin:0 0 6px; font-size:25px; }
+    .about-photo-caption p { margin:0; opacity:.9; }
+    .about-feature-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; margin-top:38px; }
+    .about-feature { background:#fff; border:1px solid rgba(6,75,56,.09); border-radius:14px; padding:28px 24px; box-shadow:0 10px 30px rgba(0,0,0,.045); }
+    .about-feature .feature-icon { width:48px; height:48px; display:grid; place-items:center; border-radius:50%; background:#f7f0df; color:#9b7429; font-size:22px; margin-bottom:17px; }
+    .about-feature h3 { color:var(--green-deep); margin:0 0 10px; font-size:20px; }
+    .about-feature p { margin:0; line-height:1.75; }
+    .about-steps .card { border:1px solid rgba(6,75,56,.1); border-radius:14px; box-shadow:0 10px 28px rgba(0,0,0,.045); }
+    .about-steps .icon { color:#a47b2d; background:#f7f0df; }
+    .about-tutors .tutor-card { border:1px solid rgba(6,75,56,.1); border-radius:14px; box-shadow:0 10px 28px rgba(0,0,0,.045); padding:30px 24px; }
+    .about-tutors .tutor-avatar { background:linear-gradient(135deg,#064b38,#0c7654); color:#fff; box-shadow:0 8px 20px rgba(6,75,56,.2); }
+    .about-tutors .tutor-role { color:#a47b2d; font-weight:700; }
+    .about-cta { padding:58px 0; background:linear-gradient(120deg,#043d2d,#0a6548); color:#fff; text-align:center; }
+    .about-cta h2 { color:#fff; margin:0 0 12px; font-size:clamp(26px,3vw,36px); }
+    .about-cta p { max-width:650px; margin:0 auto 24px; line-height:1.8; color:rgba(255,255,255,.88); }
+    .about-cta .quran-btn-gold { display:inline-flex; align-items:center; justify-content:center; }
+    @media (max-width:800px) {
+      .about-intro { padding:54px 0; }
+      .about-intro .split { gap:28px; }
+      .about-feature-grid { grid-template-columns:1fr; gap:16px; }
+      .about-photo,.about-photo img { min-height:280px; }
+    }
+  </style>
 </head>
 <body>
 
@@ -35,70 +67,42 @@
       <a href="pricing.html">Pricing</a>
       <a href="contact.html">Contact</a>
     </div>
-    <a class="btn" href="https://wa.me/60143900851?text=Assalam-o-Alaikum%21%20I%20want%20to%20begin%20my%20Quran%20journey%20with%20Al%20Noor%20Quran%20Academy.%20Please%20arrange%20my%20FREE%20Trial%20Class.%20JazakAllah%21" target="_blank">
-    🌙 Book Your FREE Trial Class
-</a>
+    <a class="btn" href="contact.html">Free Trial</a>
   </div>
 </nav>
 
-<section class="quran-hero">
+<section class="quran-page-banner">
   <div class="quran-hero-overlay" aria-hidden="true"></div>
-  <div class="container quran-hero-content">
-    <span class="quran-eyebrow">WELCOME TO</span>
-    <h1>Al Noor Quran Academy</h1>
-    <h2>Online Quran Learning</h2>
-    <div class="quran-divider" aria-hidden="true"><span>✦</span></div>
-    <p class="quran-hero-text">
-      Learn Quran Online with Tajweed<br>and Islamic Education
-    </p>
-    <p class="quran-hero-description">
-      Quality Quranic education for kids &amp; adults from the comfort of your home.
-    </p>
+  <div class="container quran-page-banner-content">
+    <span class="quran-eyebrow">ABOUT AL NOOR</span>
+    <h1>Growing With the Quran</h1>
+    <p>Helping students build a lifelong connection with the Holy Quran through caring, accessible online learning.</p>
     <div class="quran-hero-buttons">
-      <a href="contact.html" class="quran-btn-outline">▣ BOOK A FREE TRIAL CLASS</a>
-      <a href="https://wa.me/923359195417"
-        class="quran-btn-gold" target="_blank" rel="noopener noreferrer">
-        CONTACT US ON WHATSAPP
-      </a>
+      <a class="btn" href="contact.html">🌙 Book Your FREE Trial Class</a>
+      <a class="quran-btn-gold" href="courses.html">EXPLORE OUR COURSES</a>
     </div>
   </div>
 </section>
 
-<section class="section altbg">
+<section class="section altbg about-intro">
   <div class="container">
-    <div class="heading reveal">
-      <span>About Al Noor</span>
-      <h2>Growing With the Quran</h2>
-      <p>
-        Al Noor Quran Academy helps students build a strong connection
-        with the Holy Quran through accessible online education.
-      </p>
-    </div>
-
     <div class="split">
-      <div class="visual reveal quran-photo-wrap">
-        <img src="quran-learning.jfif"
-          class="quran-learning-photo"
-          alt="Holy Quran pages for online Quran learning"
-          loading="lazy">
-        <div class="quran-photo-overlay" aria-hidden="true"></div>
-        <div class="quran-photo-caption">
+      <div class="about-photo reveal">
+        <img src="quran-learning.jfif" alt="Holy Quran for online Quran learning" loading="lazy">
+        <div class="about-photo-caption">
           <h3>Learn From Anywhere</h3>
-          <p>Online Quran education worldwide</p>
+          <p>Meaningful Quran education, wherever you are</p>
         </div>
       </div>
-
-      <div class="reveal">
-        <h2 class="mission-heading">Our Mission</h2>
-        <p>
-          Our mission is to make quality Quranic and Islamic education
-          accessible to Muslims worldwide, with caring teachers and
-          a structured learning approach.
-        </p>
+      <div class="about-copy reveal">
+        <span class="about-kicker">Our Story</span>
+        <h2>Making Quran Learning Accessible to Every Home</h2>
+        <p>Al Noor Quran Academy helps children and adults develop a strong connection with the Holy Quran through structured, one-to-one online classes.</p>
+        <p>Our learning approach focuses on clear guidance, steady progress and a welcoming environment where every student can learn at their own pace.</p>
         <div class="list">
-          <div><b class="check">✓</b> Quran reading &amp; Tajweed</div>
+          <div><b class="check">✓</b> Quran reading with Tajweed</div>
           <div><b class="check">✓</b> Hifz and Islamic studies</div>
-          <div><b class="check">✓</b> Flexible online learning</div>
+          <div><b class="check">✓</b> Flexible online learning worldwide</div>
         </div>
       </div>
     </div>
@@ -108,8 +112,36 @@
 <section class="section">
   <div class="container">
     <div class="heading reveal">
+      <span>What Guides Us</span>
+      <h2>Our Mission &amp; Values</h2>
+      <p>We aim to make Quranic education welcoming, consistent and meaningful for every learner.</p>
+    </div>
+    <div class="about-feature-grid">
+      <article class="about-feature reveal">
+        <div class="feature-icon" aria-hidden="true">✦</div>
+        <h3>Our Mission</h3>
+        <p>To make quality Quranic and Islamic education accessible to Muslims worldwide through caring tutors and a structured learning approach.</p>
+      </article>
+      <article class="about-feature reveal">
+        <div class="feature-icon" aria-hidden="true">☾</div>
+        <h3>Our Approach</h3>
+        <p>We support each student with lessons suited to their current level, learning goals and preferred class schedule.</p>
+      </article>
+      <article class="about-feature reveal">
+        <div class="feature-icon" aria-hidden="true">♡</div>
+        <h3>Our Commitment</h3>
+        <p>We strive to create a respectful, encouraging learning experience for children and adults learning from home.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section altbg about-steps">
+  <div class="container">
+    <div class="heading reveal">
       <span>How It Works</span>
       <h2>Start Learning in 3 Easy Steps</h2>
+      <p>A simple path from your first message to your first lesson.</p>
     </div>
     <div class="grid">
       <div class="card reveal">
@@ -124,22 +156,19 @@
       </div>
       <div class="card reveal">
         <div class="icon">03</div>
-        <h3>1-to-1 Class</h3>
-        <p>Start live lessons with a suitable Quran tutor.</p>
+        <h3>One-to-One Class</h3>
+        <p>Begin live lessons with a suitable Quran tutor.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section altbg">
+<section class="section about-tutors">
   <div class="container">
     <div class="heading reveal">
       <span>Our Team</span>
       <h2>Meet Our Tutors</h2>
-      <p>
-        Qualified, experienced male and female tutors —
-        matched to your child's age, level and comfort.
-      </p>
+      <p>Male and female tutors available to support students with patient, structured online learning.</p>
     </div>
     <div class="grid">
       <div class="tutor-card reveal">
@@ -164,6 +193,14 @@
   </div>
 </section>
 
+<section class="about-cta">
+  <div class="container reveal">
+    <h2>Begin Your Quran Journey With Us</h2>
+    <p>Take the first step with a free trial class and discover an online learning approach that fits your goals.</p>
+    <a class="quran-btn-gold" href="contact.html">BOOK A FREE TRIAL CLASS</a>
+  </div>
+</section>
+
 <footer>
   <div class="container footgrid">
     <div>
@@ -179,21 +216,15 @@
     </div>
     <div>
       <h3>Contact</h3>
-      <a href="https://wa.me/60143900851" target="_blank" rel="noopener noreferrer">
-        WhatsApp: +60 143900851
-      </a>
+      <a href="https://wa.me/60143900851" target="_blank" rel="noopener noreferrer">WhatsApp: +60 143900851</a>
       <a href="contact.html">Free Trial</a>
     </div>
   </div>
   <div class="container copy">© 2026 Al Noor Quran Academy. All rights reserved.</div>
 </footer>
 
-<a class="wa wa-original"
-  href="https://wa.me/60143900851"
-  target="_blank" rel="noopener noreferrer"
-  aria-label="Chat with Al Noor Quran Academy on WhatsApp">
-  <svg viewBox="0 0 32 32" role="img" aria-label="WhatsApp"
-    xmlns="http://www.w3.org/2000/svg">
+<a class="wa wa-original" href="https://wa.me/60143900851" target="_blank" rel="noopener noreferrer" aria-label="Chat with Al Noor Quran Academy on WhatsApp">
+  <svg viewBox="0 0 32 32" role="img" aria-label="WhatsApp" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M16.02 3.2c-7.04 0-12.76 5.7-12.76 12.72 0 2.24.59 4.43 1.71 6.37L3.15 28.8l6.69-1.75a12.8 12.8 0 0 0 6.17 1.58h.01c7.03 0 12.75-5.71 12.75-12.73 0-3.4-1.32-6.6-3.73-9.01a12.68 12.68 0 0 0-9.02-3.69Zm0 23.27h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-3.97 1.04 1.06-3.87-.25-.4a10.56 10.56 0 0 1-1.62-5.61c0-5.83 4.75-10.57 10.59-10.57 2.82 0 5.47 1.1 7.46 3.1a10.5 10.5 0 0 1 3.09 7.47c0 5.83-4.75 10.57-10.56 10.57Zm5.81-7.92c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.18.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.84-1.59-1.88-1.77-2.2-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.71-1.71-.98-2.34-.26-.61-.52-.53-.71-.54h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.08-1.11 2.63s1.14 3.05 1.3 3.26c.16.21 2.23 3.4 5.4 4.77.75.32 1.34.52 1.8.66.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.15-1.5.26-.74.26-1.37.18-1.5-.08-.13-.29-.21-.61-.37Z"/>
   </svg>
 </a>
