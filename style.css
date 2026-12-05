@@ -1659,3 +1659,105 @@ section.section:has(h2:first-child) p {
   box-shadow: 0 4px 15px rgba(6, 95, 70, 0.06);
 }
 
+.academy-intro {
+  padding: 60px 20px;
+  background: #f4fbf6;
+}
+
+.intro-box {
+  max-width: 1000px;
+  margin: auto;
+  padding: 55px 45px;
+  background: linear-gradient(
+    145deg,
+    #064b35,
+    #022e21
+  );
+  border: 2px solid #d4af37;
+  border-radius: 28px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+  color: #ffffff;
+  text-align: center;
+}
+
+.intro-box h2 {
+  font-size: 38px;
+  line-height: 1.4;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+.intro-box h2 span {
+  color: #f3ca52;
+}
+
+.gold-line {
+  width: 120px;
+  height: 3px;
+  background: #d4af37;
+  margin: 25px auto 35px;
+  border-radius: 10px;
+}
+
+.intro-box p {
+  font-size: 18px;
+  line-height: 1.9;
+  color: #e8f5ec;
+  margin-bottom: 22px;
+}
+
+.tutor-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 25px;
+  padding: 16px 28px;
+  background: linear-gradient(
+    135deg,
+    #f3ca52,
+    #d4af37
+  );
+  color: #064b35;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 50px;
+  box-shadow: 0 5px 20px rgba(212, 175, 55, 0.25);
+}
+
+.tutor-badge span {
+  background: #064b35;
+  color: #f3ca52;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+@media (max-width: 600px) {
+  .academy-intro {
+    padding: 35px 15px;
+  }
+
+  .intro-box {
+    padding: 35px 22px;
+    border-radius: 20px;
+  }
+
+  .intro-box h2 {
+    font-size: 27px;
+  }
+
+  .intro-box p {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: left;
+  }
+
+  .tutor-badge {
+    font-size: 14px;
+    padding: 13px 18px;
+  }
+}
+
